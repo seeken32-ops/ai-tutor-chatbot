@@ -1,0 +1,133 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>AI Tutor — Learn Anything</title>
+  <link rel="stylesheet" href="style.css" />
+  <!-- Google Fonts: Sora (display) + Source Serif 4 (body) -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Sora:wght@300;400;600;700&family=Source+Serif+4:ital,opsz,wght@0,8..60,300;0,8..60,400;1,8..60,300&display=swap" rel="stylesheet"/>
+</head>
+<body>
+
+  <!-- ═══════════════════════════════════════════════════════ -->
+  <!--  SIDEBAR                                               -->
+  <!-- ═══════════════════════════════════════════════════════ -->
+  <aside class="sidebar">
+    <div class="sidebar-header">
+      <div class="logo">
+        <span class="logo-icon">✦</span>
+        <span class="logo-text">TutorAI</span>
+      </div>
+    </div>
+
+    <nav class="sidebar-nav">
+      <button class="new-chat-btn" id="newChatBtn">
+        <span class="btn-icon">＋</span>
+        New Conversation
+      </button>
+
+      <div class="nav-section-label">Suggested Topics</div>
+      <div class="topic-chips">
+        <button class="topic-chip" data-topic="Explain what a variable is in programming">🧮 Variables</button>
+        <button class="topic-chip" data-topic="How does the internet work? Explain simply">🌐 The Internet</button>
+        <button class="topic-chip" data-topic="What is photosynthesis? Step by step">🌿 Photosynthesis</button>
+        <button class="topic-chip" data-topic="Explain fractions with an example">½ Fractions</button>
+        <button class="topic-chip" data-topic="What is Newton's first law of motion?">🍎 Newton's Laws</button>
+        <button class="topic-chip" data-topic="How do I write a good essay introduction?">✍️ Essay Writing</button>
+        <button class="topic-chip" data-topic="Explain what DNA is and how it works">🧬 DNA</button>
+        <button class="topic-chip" data-topic="What is machine learning in simple terms?">🤖 Machine Learning</button>
+      </div>
+    </nav>
+
+    <div class="sidebar-footer">
+      <div class="memory-indicator" id="memoryIndicator">
+        <span class="memory-dot"></span>
+        <span class="memory-text">Remembering last <strong id="msgCount">0</strong> messages</span>
+      </div>
+      <div class="sidebar-badge">Powered by Cerebras · Free</div>
+    </div>
+  </aside>
+
+  <!-- ═══════════════════════════════════════════════════════ -->
+  <!--  MAIN CHAT AREA                                        -->
+  <!-- ═══════════════════════════════════════════════════════ -->
+  <main class="chat-container">
+
+    <!-- Top Bar -->
+    <header class="chat-header">
+      <button class="mobile-menu-btn" id="mobileMenuBtn">☰</button>
+      <div class="header-center">
+        <span class="header-title">AI Tutor</span>
+        <span class="header-subtitle">Patient · Step-by-step · Free</span>
+      </div>
+      <div class="header-status">
+        <span class="status-dot" id="statusDot"></span>
+        <span class="status-label" id="statusLabel">Ready</span>
+      </div>
+    </header>
+
+    <!-- Messages Area -->
+    <div class="messages-area" id="messagesArea">
+
+      <!-- Welcome Screen (shown when no messages) -->
+      <div class="welcome-screen" id="welcomeScreen">
+        <div class="welcome-icon">✦</div>
+        <h1 class="welcome-title">What would you<br/>like to learn today?</h1>
+        <p class="welcome-subtitle">
+          I'm your personal AI tutor. I'll explain anything step-by-step,
+          use examples, and make sure you truly understand — not just get an answer.
+        </p>
+        <div class="welcome-features">
+          <div class="feature-card">
+            <span class="feature-icon">📋</span>
+            <span>Step-by-step<br/>explanations</span>
+          </div>
+          <div class="feature-card">
+            <span class="feature-icon">💡</span>
+            <span>Real examples<br/>& analogies</span>
+          </div>
+          <div class="feature-card">
+            <span class="feature-icon">🧠</span>
+            <span>Guiding<br/>questions</span>
+          </div>
+          <div class="feature-card">
+            <span class="feature-icon">♾️</span>
+            <span>Any subject,<br/>any level</span>
+          </div>
+        </div>
+      </div>
+
+      <!-- Chat messages are dynamically inserted here by script.js -->
+    </div>
+
+    <!-- Input Area -->
+    <footer class="input-area">
+      <div class="input-wrapper">
+        <textarea
+          id="userInput"
+          class="chat-input"
+          placeholder="Ask me anything — math, science, coding, history…"
+          rows="1"
+          maxlength="2000"
+        ></textarea>
+        <button class="send-btn" id="sendBtn" aria-label="Send message">
+          <svg class="send-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+            <line x1="22" y1="2" x2="11" y2="13"></line>
+            <polygon points="22 2 15 22 11 13 2 9 22 2"></polygon>
+          </svg>
+        </button>
+      </div>
+      <p class="input-hint">Press <kbd>Enter</kbd> to send · <kbd>Shift+Enter</kbd> for new line</p>
+    </footer>
+
+  </main>
+
+  <!-- Mobile Sidebar Overlay -->
+  <div class="sidebar-overlay" id="sidebarOverlay"></div>
+
+  <script src="script.js"></script>
+</body>
+</html>
