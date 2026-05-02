@@ -7,15 +7,30 @@
     "start": "node server.js",
     "dev": "nodemon server.js"
   },
-  "keywords": ["ai", "tutor", "chatbot", "cerebras", "education"],
+  "keywords": [
+    "ai",
+    "tutor",
+    "chatbot",
+    "cerebras",
+    "education"
+  ],
   "author": "",
   "license": "MIT",
   "dependencies": {
-    "axios": "^1.7.9",
-    "dotenv": "^16.4.7",
-    "express": "^4.21.2"
+    "axios": "^1.15.2",
+    "cors": "^2.8.6",
+    "dotenv": "^16.6.1",
+    "express": "^4.22.1"
   },
   "devDependencies": {
     "nodemon": "^3.1.9"
-  }
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/seeken32-ops/ai-tutor-chatbot.git"
+  },
+  "bugs": {
+    "url": "https://github.com/seeken32-ops/ai-tutor-chatbot/issues"
+  },
+  "homepage": "https://github.com/seeken32-ops/ai-tutor-chatbot#readme"
 }
